@@ -1,0 +1,11 @@
+{
+  "parameters": {
+    "cloud_model": { "defaultValue": { "value": "gemini-3.5-flash-lite" }, "description": "Cloud fallback model for short tasks", "valueType": "STRING" },
+    "cloud_model_heavy": { "defaultValue": { "value": "gemini-3.5-flash" }, "description": "Cloud model for long or open-ended tasks", "valueType": "STRING" },
+    "route_cloud_min_chars": { "defaultValue": { "value": "1200" }, "description": "Above this length, Smart route prefers the cloud", "valueType": "NUMBER" },
+    "ai_scan_enabled": { "defaultValue": { "value": "true" }, "description": "Kill switch for the on-device contextual scan", "valueType": "BOOLEAN" },
+    "scan_chunk_chars": { "defaultValue": { "value": "2500" }, "description": "Chunk size for on-device scanning", "valueType": "NUMBER" },
+    "prompt_version": { "defaultValue": { "value": "v2" }, "description": "Prompt version tag", "valueType": "STRING" },
+    "cloud_heavy_timeout_ms": { "defaultValue": { "value": "12000" }, "description": "If the larger cloud model has not started answering within this many ms, fall back to cloud_model", "valueType": "NUMBER" }
+  }
+}

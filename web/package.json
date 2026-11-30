@@ -1,0 +1,24 @@
+{
+  "name": "privacy-shield-web",
+  "version": "1.0.0",
+  "description": "Privacy Shield web app and Chrome extension",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:ext": "vite build -c vite.extension.config.ts",
+    "typecheck": "tsc -p .",
+    "test": "vitest run"
+  },
+  "license": "Apache-2.0",
+  "dependencies": {
+    "firebase": "^13.4.0"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.7",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8",
+    "vitest": "^5.1.1"
+  },
+  "private": true,
+  "type": "module"
+}

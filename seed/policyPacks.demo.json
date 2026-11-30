@@ -1,0 +1,12 @@
+{
+  "_doc": "Create this as Firestore document policyPacks/demo (see docs/SETUP.md step 6).",
+  "name": "Northwind Health (demo)",
+  "terms": [
+    { "term": "Northwind Health", "type": "ORG" },
+    { "term": "Project Bluebird", "type": "CUSTOM" },
+    { "term": "Ravi", "type": "PERSON" }
+  ],
+  "patterns": [
+    { "name": "Internal hostnames", "regex": "\\b[a-z0-9-]+\\.corp\\.northwind\\.internal\\b" }
+  ]
+}

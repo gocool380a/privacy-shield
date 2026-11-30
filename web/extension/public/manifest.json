@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Privacy Shield: safe AI for any text",
+  "short_name": "Privacy Shield",
+  "version": "1.0.0",
+  "description": "Strips names, IDs, health details and secrets on-device with Gemini Nano before any cloud AI sees your text, then puts them back in the answer.",
+  "minimum_chrome_version": "139",
+  "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "action": { "default_title": "Open Privacy Shield", "default_icon": { "16": "icons/16.png", "48": "icons/48.png" } },
+  "side_panel": { "default_path": "sidepanel.html" },
+  "background": { "service_worker": "background.js" },
+  "permissions": ["sidePanel", "contextMenus", "storage"],
+  "content_scripts": [
+    { "matches": ["<all_urls>"], "js": ["content.js"], "run_at": "document_idle", "all_frames": false }
+  ],
+  "commands": {
+    "_execute_action": {
+      "suggested_key": { "default": "Alt+Shift+S" },
+      "description": "Open Privacy Shield"
+    }
+  }
+}
