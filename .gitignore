@@ -1,0 +1,17 @@
+node_modules/
+web/dist/
+web/dist-extension/
+*.zip
+.env
+.env.local
+.env.*.local
+.firebase/
+# Mobile
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/app/google-services.json
+ios/**/GoogleService-Info.plist
+ios/**/xcuserdata/
+.DS_Store
