@@ -6,7 +6,7 @@ Privacy Shield finds names, health details, account numbers and API keys in your
 
 Built for **#BuildHybridAI 2026** with the **Firebase AI Logic hybrid inference SDK**. Runs as a **web app** and a **Chrome extension** (both live and tested). Android and iOS ports of the same engine are included as source.
 
-> **Live demo: https://privacy-shield-33c64.web.app** (Chrome on desktop for on-device Gemini Nano) · Source: https://github.com/gocool380a/privacy-shield · Demo video: `<YouTube link>`
+> **Live demo: https://privacy-shield-33c64.web.app** (Chrome on desktop for on-device Gemini Nano) · Source: https://github.com/gocool380a/privacy-shield · Demo video: https://youtu.be/bcadt_iduTQ
 
 ---
 
